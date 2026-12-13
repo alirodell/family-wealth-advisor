@@ -7,6 +7,28 @@ the one in the plugin manifests (`plugin.json`, `.claude-plugin/plugin.json`,
 works. Changes to the repository itself (CI, README) are listed under the next
 release, or under **Unreleased** until one ships.
 
+## 1.4.3 — 2026-12-13
+
+### Fixed
+- **Social Security spousal timing** ([#18](https://github.com/alirodell/family-wealth-advisor/issues/18)).
+  `SKILL.md` now states that a spousal benefit cannot start until the worker files,
+  is capped at 50% of the worker's PIA and earns no delayed credits, so deferring the
+  higher earner to 70 also defers the spouse's top-up. The earlier guidance let an
+  agent recommend "worker claims at 70, spouse takes spousal at full retirement age"
+  for a couple too close in age for that to work. Claiming ages are now compared on
+  household cash flows (own, spousal top-up, survivor), with the lost spousal months
+  counted as a cost of deferral, and the mitigations to check (the spouse claiming
+  their own benefit early under deemed filing; a small top-up). The break-even method
+  in `REFERENCE.md` is rewritten to match.
+- **HSA withdrawals before 65** ([#21](https://github.com/alirodell/family-wealth-advisor/issues/21)).
+  The bridge guidance no longer lets an HSA be treated as a tax-free source for
+  general spending before 65, where a non-medical withdrawal is taxed plus a 20%
+  additional tax. `REFERENCE.md` adds a table of what an HSA can pay before and from
+  65, including reimbursement of earlier expenses with saved receipts.
+- **Cash-buffer spending rule** ([#21](https://github.com/alirodell/family-wealth-advisor/issues/21)).
+  The buffer is now drawn while the *market* is below its previous high, not the
+  portfolio balance, which withdrawals alone keep below its high.
+
 ## 1.4.2 — 2026-12-13
 
 ### Changed

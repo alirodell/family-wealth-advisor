@@ -7,11 +7,23 @@ the one in the plugin manifests (`plugin.json`, `.claude-plugin/plugin.json`,
 works. Changes to the repository itself (CI, README) are listed under the next
 release, or under **Unreleased** until one ships.
 
-## Unreleased
+## 1.4.2 — 2026-12-13
+
+### Changed
+- Removed the commodity-exposure line (direct commodity vs. single miners vs.
+  diversified miners) from `SKILL.md`'s portfolio analysis section. An eval run
+  with the line removed scored the same as with it, so it no longer changes the
+  model's answers.
 
 ### Repository
 - Added this changelog, linked from the README, and a CI check that fails if the
   plugin's version has no entry here.
+- Retired three eval cases that the model now passes without the skill, based on
+  a with/without-skill run of the full suite (3 runs per arm):
+  `family-wealth-advisor-tier-2-growing-household-order-of-operations` (1.00 with
+  and without), `family-wealth-advisor-commodity-investment-question` (1.00 vs.
+  0.93) and `family-wealth-advisor-backdoor-roth-pro-rata` (0.92 vs. 0.83). Nine
+  cases remain.
 
 ## 1.4.1 — 2026-11-28
 

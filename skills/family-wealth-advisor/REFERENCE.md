@@ -356,6 +356,7 @@ SKILL.md's retirement-planning guidance (claiming-age optimization, the spousal 
 ### What to verify, and where
 - **Maximum benefit and the current-year COLA** — use the SSA's annual COLA fact sheet rather than a remembered number.
 - **Claiming-age reductions and delayed-retirement credits** — SSA's Benefits Planner pages give the reduction schedule by birth year and full retirement age.
+- **Spousal benefits and deemed filing** — a spousal benefit is payable only once the worker has filed (a worker who suspends also suspends benefits paid to others on their record), is capped at 50% of the worker's PIA at the spouse's full retirement age, is reduced if taken earlier, and earns no delayed retirement credits. For anyone born on or after January 2, 1954, filing for either their own or a spousal benefit is deemed a filing for both. SSA's spousal benefits pages cover the reduction percentages by age.
 - **Survivor benefits, including the child-in-care and age-60 eligibility rules** behind the blackout-period analysis — use SSA's survivor benefits pages, and read the child-benefit and widow(er) sections separately.
 - **The retirement earnings test** — relevant to anyone claiming before full retirement age while still working.
 - **Medicare premiums and income-related surcharges (IRMAA)** — IRMAA is assessed on income from two years prior, which matters for planning large Roth conversions or a liquidity event near age 63–65.
@@ -408,15 +409,34 @@ One row per year from retirement to the claiming age, with these columns:
 |---|---|
 | Living costs | Inflate at the stated rate, except a fixed-rate mortgage payment, which stays flat in nominal dollars until payoff |
 | Education | Tuition and college costs that fall inside the window, placed by the child's actual grade |
-| Healthcare | Pre-Medicare coverage for anyone under 65, plus Medicare premiums for anyone over it. Price it separately; healthcare usually inflates faster than general spending |
+| Healthcare | Pre-Medicare coverage for anyone under 65, plus Medicare premiums for anyone over it. Price it separately; healthcare usually inflates faster than general spending. An HSA can pay part of this column (see below), but don't treat it as a general tax-free source before 65 |
 | Social Security received | Zero until the claiming age in the base case; filled in for an earlier-claiming comparison |
 | Tax | Computed with the stacking method below, not a flat rate |
 | Total drawn, and as % of the portfolio | The figure that answers "can we afford the bridge" |
 
 Run at least a base case, a lower-return or lower-savings case, and a bad-start case (a market decline in the first year or two). Where the plan has a cash buffer, show its build-up years before retirement and its use during the bridge.
 
+### HSA withdrawals in the bridge
+| Withdrawal | Before 65 | From 65 |
+|---|---|---|
+| Qualified medical expenses (including reimbursement of earlier expenses incurred after the HSA was opened, with receipts kept) | Tax-free | Tax-free |
+| COBRA premiums; health premiums while receiving unemployment compensation; qualified long-term-care premiums (capped by age) | Tax-free | Tax-free |
+| Individual-market (ACA) premiums | Taxable plus 20% additional tax (not a qualified expense) | — |
+| Medicare Part A, B, D and Medicare Advantage premiums | — | Tax-free |
+| Medigap premiums | — | Taxable as income, no additional tax |
+| Anything else | Taxable as income **plus a 20% additional tax** | Taxable as income, no additional tax |
+
+So in a withdrawal-order model, the HSA is not a third tax-free account after taxable and Roth before 65. Use it against the qualified part of the healthcare column, or against saved receipts, and otherwise leave it invested until 65. Each spouse can no longer contribute to an HSA once they enroll in Medicare, and a non-spouse beneficiary inheriting an HSA owes income tax on the whole balance, both of which favor spending it during the couple's lifetimes.
+
 ### Break-even age for a later claim
-Accumulate both benefit streams month by month from the earlier claiming age, discounting each month's payment at a chosen real rate, and find the first month in which the later claim's cumulative value overtakes the earlier claim's. Report it at two or three real rates (0%, 2% and 4% is a useful spread): break-even moves several years later as the rate rises. Alongside it, report the portfolio value given up by waiting, measured at the later claiming age, and the survivor value of the higher benefit (the annual difference times the survivor's expected remaining years) — for a couple with a wide age gap, the survivor value often decides the question.
+Compare the claiming options on **household** cash flows, not the worker's benefit alone. For a married couple, each month's figure is the sum of:
+
+1. the worker's own benefit, from their claiming month;
+2. the spouse's own benefit, from the spouse's claiming month;
+3. the spousal top-up — 50% of the worker's PIA minus the spouse's own PIA, reduced if the spouse is under full retirement age when it starts — beginning **no earlier than the later of** the worker's filing month and the spouse's own filing month (and the spouse's 62nd birthday);
+4. after the first death, the survivor benefit in place of the deceased's and the survivor's own (the survivor gets the larger of the two, not both).
+
+Accumulate the streams for each option month by month from the earliest claiming date being compared, discounting each month's payment at a chosen real rate, and find the first month in which the later claim's cumulative value overtakes the earlier claim's. Report it at two or three real rates (0%, 2% and 4% is a useful spread): break-even moves several years later as the rate rises. When the worker's deferral also delays a spousal top-up, the lost spousal months can push break-even out by years; show them as their own line so the client can see the cost. Alongside it, report the portfolio value given up by waiting, measured at the later claiming age, and the survivor value of the higher benefit (the annual difference times the survivor's expected remaining years) — for a couple with a wide age gap, the survivor value often decides the question. Lead with the direction, and say when the answer is close.
 
 ### Withdrawal taxes by stacking
 1. Total ordinary income: wages, pre-tax account withdrawals, Roth conversions, interest, and the taxable share of Social Security (up to 85% federally — IRS Publication 915).
@@ -437,10 +457,12 @@ The gain share of each taxable sale comes from cost-basis figures (market value 
 ### Cash buffer arithmetic
 - **Build time from new savings**: years = ln(1 + target × y ÷ S) ÷ ln(1 + y), where S is annual new taxable savings and y is the after-tax cash yield. Divert savings for that many years before the retirement date.
 - **Carrying cost**: roughly buffer × (expected investment return − after-tax cash yield) × years held. A buffer that is refilled to stay full is held for the whole bridge, so it costs more in normal markets than one spent down early.
-- **Spending rule**: draw from the buffer only while the portfolio is below its previous high, and refill after recovery. Holding cash during a crash, and not having to sell at the bottom, is where its value comes from.
+- **Spending rule**: draw from the buffer only while the **market** (the portfolio's return index, or a broad index) is below its previous high, and refill once it recovers. Don't key the rule to the portfolio's balance: withdrawals alone keep the balance below its previous high, so a balance-based rule spends the buffer in normal markets. In a model, track a cumulative return index separately from the balance. Holding cash during a crash, and not having to sell at the bottom, is where its value comes from.
 
 ### Sources
 - [Delayed Retirement Credits (SSA)](https://www.ssa.gov/benefits/retirement/planner/delayret.html) — credits stop at 70
+- [Who can get Family benefits (SSA)](https://www.ssa.gov/family/eligibility) — a spouse qualifies only once the worker is entitled to (has filed for) retirement benefits; up to half the worker's benefit
+- [Publication 969 — Health Savings Accounts and Other Tax-Favored Health Plans (IRS)](https://www.irs.gov/publications/p969) — qualified expenses, insurance premiums that qualify, and the 20% additional tax
 - [Publication 915 — Social Security and Equivalent Railroad Retirement Benefits (IRS)](https://www.irs.gov/publications/p915)
 - [Publication 590-B — Distributions from IRAs (IRS)](https://www.irs.gov/publications/p590b) — life-expectancy tables in Appendix B
 - [Retirement plan and IRA required minimum distributions FAQs (IRS)](https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs)

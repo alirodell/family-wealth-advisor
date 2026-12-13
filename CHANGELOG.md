@@ -7,6 +7,39 @@ the one in the plugin manifests (`plugin.json`, `.claude-plugin/plugin.json`,
 works. Changes to the repository itself (CI, README) are listed under the next
 release, or under **Unreleased** until one ships.
 
+## 1.5.0 — 2026-12-13
+
+### Added
+- **Setting the retirement spending need** ([#19](https://github.com/alirodell/family-wealth-advisor/issues/19)).
+  A new `SKILL.md` subsection says that spending taken from transaction exports
+  misses whatever is deducted from pay (health premiums above all), and to rebuild
+  the baseline from a pay stub. Health cover is now a separate line in every phase:
+  employer cover while working, private or marketplace cover before 65 for each
+  spouse, and Medicare from 65 for life, inside the need that sets the portfolio
+  target, not just the bridge. `REFERENCE.md` adds a "need at retirement" method,
+  the 2027 Medicare Part B premium ($209.40) and Part B and Part D IRMAA tables from
+  CMS, the Part D base premium, a thresholds-table row, and a note that the enhanced
+  marketplace premium tax credits remain expired, so the 400% FPL cliff applies.
+- **Sizing life insurance** ([#20](https://github.com/alirodell/family-wealth-advisor/issues/20)).
+  A year-by-year, after-tax method in `SKILL.md`, with the steps in a new
+  `REFERENCE.md` section: survivor income by type with its own start and stop
+  dates, replacement health cover (COBRA, then individual market), tax on the
+  survivor's income as filing status steps down (joint in the year of death,
+  qualifying surviving spouse for two years only with a dependent child, then head
+  of household, then single), and existing cover netted, noting that group life
+  ends with the job. The diagnostic's Insurance Audit points to it.
+- **One pass/fail test for every scenario** ([#21](https://github.com/alirodell/family-wealth-advisor/issues/21)),
+  stated before any scenario is run.
+- **Rising gain share in today's-dollar models** ([#21](https://github.com/alirodell/family-wealth-advisor/issues/21)):
+  cost basis is fixed in nominal dollars, so the gain share of taxable sales rises
+  over a real-dollar projection, with a worked example in `REFERENCE.md`.
+
+### Repository
+- Added the `retirement-need-from-budget-export` eval case (four graders). Over 3
+  runs per arm it scored 0.83 with this version, 0.67 with 1.4.3 and 0.42 with no
+  skill. A life-insurance sizing case was tried and not added: 1.4.3 already
+  scored 1.00 on it.
+
 ## 1.4.3 — 2026-12-13
 
 ### Fixed

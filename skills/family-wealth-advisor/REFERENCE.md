@@ -15,6 +15,7 @@ Cross-cutting reference material that applies regardless of income tier. See `re
 8. [Retirement Income: Social Security, Medicare, and the Healthcare Bridge](#retirement-income-social-security-medicare-and-the-healthcare-bridge)
 9. [Equity Compensation and Investment Protections](#equity-compensation-and-investment-protections)
 10. [Retirement Decumulation: Bridge Funding, Withdrawal Taxes, Roth Conversions and Cash Buffers](#retirement-decumulation-bridge-funding-withdrawal-taxes-roth-conversions-and-cash-buffers)
+11. [Sizing Life Insurance: The Year-by-Year Survivor Gap](#sizing-life-insurance-the-year-by-year-survivor-gap)
 
 ---
 
@@ -39,6 +40,7 @@ Both years are shown during the changeover: 2026 figures still govern 2026 retur
 | Standard deduction (single / MFJ) | $16,100 / $32,200 | $16,600 / $33,200 | Household (MFJ figure shown) | Determines whether itemizing is worthwhile — the gate on charitable bunching strategies |
 | Long-term capital gains bands (single / MFJ), by taxable income | 0% up to $49,450 / $98,900; 15% up to $545,500 / $613,700; 20% above | 0% up to $51,050 / $102,100; 15% up to $563,200 / $633,600; 20% above | Household — the MFJ figures are the joint numbers; do not double them | Gains stack on top of ordinary income, so ordinary income (including Roth conversions) fills the 0% band first. Central to bridge-year withdrawal taxes and conversion costs; see [Retirement Decumulation](#retirement-decumulation-bridge-funding-withdrawal-taxes-roth-conversions-and-cash-buffers) |
 | Required minimum distribution (RMD) starting age | 73 if born 1951–1958; 75 if born 1960 or later; 1959 births are ambiguous in the statute (proposed regulations say 73 — confirm against the final rule) | Same — set by birth year, not indexed | **Per person**, by that person's birth year | Sets when the conversion window closes and forced taxable income begins. The often-quoted "70½" is the pre-2020 age and is obsolete |
+| Medicare Part B standard premium; IRMAA starts above (single / MFJ) | $202.90 a month; MAGI $109,000 / $218,000 | $209.40 a month; MAGI $112,000 / $224,000 | **Per person** for the premium (each spouse on Medicare pays it); the IRMAA test uses the household's MAGI from two years earlier | A permanent cost from 65 that belongs in the retirement need, not only the bridge. Part D adds a plan premium (base beneficiary premium $41.33 in 2027) and its own IRMAA. Full bracket tables in [Retirement Income](#retirement-income-social-security-medicare-and-the-healthcare-bridge) |
 | Trump Account (IRC §530A) annual contribution limit | $5,000 per child, aggregate | $5,000 per child — unchanged | **Per child** — combines individual, employer, and cafeteria-plan contributions from all sources into one shared cap | Inflation indexing begins for years after 2027; see [Trump Accounts](#trump-accounts-irc-530a-custodial-accounts-for-minors) |
 | Trump Account federal seed contribution | $1,000 per eligible child, one-time | $1,000 — unchanged | Per child — does **not** count against the $5,000 annual limit above | Only for U.S.-citizen children born 1/1/2025–12/31/2028; requires an affirmative election on Form 4547 |
 | Federal estate tax exemption | $15,000,000 per individual | $15,480,000 per individual | **Per person** — portable to a surviving spouse with a timely filed election, giving $30,000,000 (2026) / $30,960,000 (2027) per couple | Made permanent and indexed by the One Big Beautiful Bill Act (OBBBA), signed July 2025 — a large increase from the pre-OBBBA 2025 figure of $13.99M; see [Estate Tax Exemptions](#estate-tax-exemptions-federal-and-state-landscape) for why state exemptions matter far more than this federal number for most Tier 5 conversations |
@@ -364,6 +366,25 @@ SKILL.md's retirement-planning guidance (claiming-age optimization, the spousal 
 - **Taxation of benefits** — a portion of benefits can be taxable depending on combined income; see IRS Publication 915.
 - **Funding the years before claiming** — the bridge layout, break-even method, withdrawal-tax stacking and conversion economics are in [Retirement Decumulation](#retirement-decumulation-bridge-funding-withdrawal-taxes-roth-conversions-and-cash-buffers).
 
+### Medicare premiums from 65 (2027)
+Price these for each spouse from their 65th birthday for life, growing faster than general inflation (state the rate). The standard Part B premium rose from $202.90 (2026) to $209.40 (2027); the Part B deductible is $292.
+
+| Household MAGI two years earlier — single | — married filing jointly | Part B monthly premium | Part D surcharge added to the plan premium |
+|---|---|---|---|
+| ≤ $112,000 | ≤ $224,000 | $209.40 | $0.00 |
+| $112,001–$141,000 | $224,001–$282,000 | $293.10 | $15.40 |
+| $141,001–$177,000 | $282,001–$354,000 | $418.80 | $39.70 |
+| $177,001–$212,000 | $354,001–$424,000 | $544.40 | $64.00 |
+| $212,001–$499,999 | $424,001–$749,999 | $670.00 | $88.30 |
+| ≥ $500,000 | ≥ $750,000 | $711.80 | $96.40 |
+
+- **Part D**: plan premiums vary; the 2027 base beneficiary premium (the national reference figure, not a quote) is $41.33 a month, and out-of-pocket drug costs are capped at $2,400 a year in 2027.
+- **Medigap or Medicare Advantage**: Medigap premiums vary widely by state, age, plan letter and pricing method, so get quotes or use a clearly labeled assumption rather than a remembered figure. Medicare Advantage often has a low or zero premium but higher cost-sharing and network limits; don't price it as free.
+- **IRMAA tiers are cliffs**: one dollar over a threshold triggers the whole surcharge for that tier. A Roth conversion, a large gain or the sale of a home two years before a Medicare year can cost more than its tax suggests. A life-changing event (retirement, death of a spouse) can be reported on Form SSA-44 to use current income instead.
+
+### Marketplace (ACA) premium tax credits before 65
+The enhanced credits of 2021–2025 expired at the end of 2025 and had not been restored for 2027 coverage as of late 2026 — check the current position before relying on this. Without them, households above 400% of the federal poverty line get no premium tax credit at all, and from tax year 2026 there is no cap on repaying excess advance credits. Eligibility uses the coverage year's MAGI, which in the bridge the household largely chooses: funding the bridge from taxable sales (only the gain counts) or Roth money keeps MAGI low, while Roth conversions and pre-tax withdrawals raise it. Some states add their own subsidies. Price the bridge both with and without a credit when MAGI is near the cliff.
+
 ### Sources
 - [2027 Cost-of-Living Adjustment (COLA) Fact Sheet (SSA)](https://www.ssa.gov/news/en/cola/factsheets/2027.html) — 3.6% COLA for 2027; taxable maximum $192,300
 - [2026 Cost-of-Living Adjustment (COLA) Fact Sheet (SSA)](https://www.ssa.gov/news/en/cola/factsheets/2026.html)
@@ -371,7 +392,10 @@ SKILL.md's retirement-planning guidance (claiming-age optimization, the spousal 
 - [Receiving Benefits While Working (SSA Benefits Planner)](https://www.ssa.gov/benefits/retirement/planner/whileworking.html)
 - [Survivor benefits (SSA)](https://www.ssa.gov/survivor)
 - [Medicare Premiums (SSA Benefits Planner)](https://www.ssa.gov/benefits/medicare/medicare-premiums.html)
-- [Medicare costs (Medicare.gov)](https://www.medicare.gov/basics/costs/medicare-costs)
+- [Medicare costs (Medicare.gov)](https://www.medicare.gov/basics/costs/medicare-costs) — 2026 and 2027 Part A, B and D figures, including the Part D out-of-pocket cap
+- [2027 Medicare Parts A & B Premiums and Deductibles (CMS)](https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles) — Part B premium, deductible and the 2027 Part B and Part D IRMAA tables
+- [Medicare Part D 2027 National Average Monthly Bid Amount Information (CMS)](https://www.cms.gov/newsroom/fact-sheets/medicare-part-d-2027-national-average-monthly-bid-amount-information) — 2027 base beneficiary premium
+- [9 Things to Watch for the 2027 ACA Open Enrollment Period (KFF)](https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/) — status of the enhanced premium tax credits and the 400% FPL cliff
 - [Reports from the Board of Trustees (SSA)](https://www.ssa.gov/oact/TR/)
 - [Publication 915 — Social Security and Equivalent Railroad Retirement Benefits (IRS)](https://www.irs.gov/publications/p915)
 - [Retirement plan and IRA required minimum distributions FAQs (IRS)](https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs)
@@ -416,6 +440,17 @@ One row per year from retirement to the claiming age, with these columns:
 
 Run at least a base case, a lower-return or lower-savings case, and a bad-start case (a market decline in the first year or two). Where the plan has a cash buffer, show its build-up years before retirement and its use during the bridge.
 
+**State one pass/fail test before running any of them**, and apply it to every scenario and variant. A workable default: the plan passes if the portfolio meets the need through the planning horizon both at a low real return and in a bad-start case at the base return. Report each scenario as pass or fail against that test, with the margin, so a ratio of 1.01 isn't called "safe" in one table and "marginal" in another.
+
+### The need at retirement
+The portfolio target is set by spending minus guaranteed income (Social Security, pensions) for each year after the bridge, not only during it. Build the spending side from the household's current spending, then:
+
+1. **Add back what is deducted from pay**, which transaction exports never see: health, dental and vision premiums, commuter benefits, FSA-funded spending, group-insurance buy-ups. Take the list from a recent pay stub and decide line by line what continues, stops or changes in retirement.
+2. **Drop what stops**: retirement-plan and HSA contributions, payroll taxes, work costs, and the mortgage after payoff.
+3. **Add health cover as its own line in every phase**: employer cover while working; private or marketplace cover before 65 for each spouse; Medicare from 65 for life (Part B, Part D, Medigap or Medicare Advantage — see [Retirement Income](#retirement-income-social-security-medicare-and-the-healthcare-bridge)), checked against the IRMAA brackets. Grow it faster than general inflation and state the rate.
+
+For a couple retiring before 65, the Medicare line alone is often several hundred dollars a month per person, and it lasts for life; leaving it out understates the portfolio target materially.
+
 ### HSA withdrawals in the bridge
 | Withdrawal | Before 65 | From 65 |
 |---|---|---|
@@ -448,6 +483,8 @@ Accumulate the streams for each option month by month from the earliest claiming
 
 The gain share of each taxable sale comes from cost-basis figures (market value minus basis, divided by market value). Without them, run a range. Lot selection — selling high-basis lots first — lowers the gain share in the early years at the cost of a higher one later.
 
+**In a model kept in today's dollars, the gain share rises over time.** Basis is fixed in nominal dollars, so its real value falls with inflation while the holdings grow. Gain share in year *t* ≈ 1 − (basis ÷ (1 + inflation)^t) ÷ real market value in year *t*, with new contributions added to basis as they are made. For example, holdings worth $100 with a $75 basis (25% gain), growing 4% a year real with 2.5% inflation and no new money, are worth about $219 in today's dollars after 20 years against a basis worth about $46: a gain share near 79%. Track basis in nominal dollars, or step the gain share up over the projection, rather than carrying today's figure forward.
+
 ### Roth conversion economics
 - **Effective conversion cost** = (total tax for the year with the conversion − total tax without it) ÷ amount converted. Include the tax on gains realized to raise the cash for the conversion tax; leaving it out understates the cost when the tax is paid from appreciated holdings.
 - **Compare against** the projected marginal rate (federal plus state) on required distributions once they start, with brackets indexed for inflation. The first distribution is the prior year-end pre-tax balance divided by the IRS life-expectancy factor (Publication 590-B, Appendix B). When the sole beneficiary is a spouse more than 10 years younger, the Joint and Last Survivor table applies instead of the Uniform Lifetime table, which produces smaller distributions — and so a weaker case for converting.
@@ -469,3 +506,48 @@ The gain share of each taxable sale comes from cost-basis figures (market value 
 - [Rev. Proc. 2025-32 (IRS)](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) — 2026 capital gains thresholds
 - [Net Investment Income Tax (Topic 559, IRS)](https://www.irs.gov/taxtopics/tc559)
 - [Medicare Premiums (SSA Benefits Planner)](https://www.ssa.gov/benefits/medicare/medicare-premiums.html) — IRMAA and the two-year lookback
+
+---
+
+## Sizing Life Insurance: The Year-by-Year Survivor Gap
+
+The steps behind SKILL.md's "Sizing Life Insurance." Run it once for each spouse's death. Work in today's dollars, state the inflation and discount rates, and keep every figure after tax.
+
+### Laying out the survivor years
+One row per year from the death to the chosen horizon (the youngest child's independence, or the survivor's own retirement):
+
+| Column | Notes |
+|---|---|
+| Survivor's earnings | Stated assumption: continues, reduces, or stops for a period. Earnings before the survivor's full retirement age reduce *their* survivor benefit under the earnings test, not the children's |
+| Survivor pensions | Employer or government survivor annuities, with their own start and stop dates |
+| Social Security: parent's benefit | About 75% of the deceased's PIA while caring for a child under 16; stops when the youngest turns 16 |
+| Social Security: each child | About 75% of the deceased's PIA until 18, or 19 while still in high school |
+| Social Security: widow(er) | From 60 (about 71.5% of PIA, rising to 100% at the survivor's full retirement age); nothing between the parent's benefit ending and 60 — the blackout period |
+| Family maximum | All benefits on one record are capped (roughly 150–180% of PIA); scale the parent's and children's benefits down proportionally when it binds |
+| Spending | The household's spending without the deceased's personal costs; hold a fixed-rate mortgage payment flat in nominal terms |
+| Health cover | If the deceased's employer provided it: COBRA for up to 36 months, then individual-market cost for the survivor and children, priced separately |
+| Education | Costs in the years they fall, by each child's grade |
+| Tax on the survivor's income | See filing status below; children's Social Security benefits are the child's income, not the parent's (IRS Publication 915) |
+| Gap | Need (spending + health + education + tax) − income |
+
+### Filing status steps down
+- **Year of death**: the survivor can still file jointly.
+- **Next two years**: qualifying surviving spouse — joint brackets and standard deduction — but only with a dependent child living at home, and only if not remarried.
+- **After that**: head of household while a qualifying dependent remains, then single. Each step raises the tax on the same income.
+
+### From gap to cover
+1. Discount the yearly gaps at two or three real rates (for example 0%, 2% and 4%) and sum them.
+2. Add one-time needs: final expenses, debts the survivor would want cleared, an emergency reserve.
+3. Subtract existing resources: individual policies; group life (it ends with the job, so it may not be there in a later year); liquid assets that are not earmarked for the survivor's own retirement. Don't count retirement accounts the survivor will need after the horizon.
+4. The remainder is the additional cover needed. Life insurance proceeds are generally received free of federal income tax; interest on proceeds paid in installments is taxable.
+5. Report the direction first (covered, or short by roughly how much), then the range across discount rates, and the years that drive it — usually the early years and the blackout period.
+
+A 10–12 times income rule of thumb is a sanity check, not a method: it ignores survivor benefits, the tax and filing-status changes, and the uneven timing of the gap.
+
+### Sources
+- [Survivor benefits (SSA)](https://www.ssa.gov/survivor) — eligibility and benefit percentages for widow(er)s, parents caring for children, and children
+- [Receiving Benefits While Working (SSA Benefits Planner)](https://www.ssa.gov/benefits/retirement/planner/whileworking.html) — the earnings test
+- [Publication 501 — Dependents, Standard Deduction, and Filing Information (IRS)](https://www.irs.gov/publications/p501) — qualifying surviving spouse and head of household rules
+- [Publication 915 — Social Security and Equivalent Railroad Retirement Benefits (IRS)](https://www.irs.gov/publications/p915) — benefits paid to a child are the child's income
+- [Life insurance & disability insurance proceeds (IRS)](https://www.irs.gov/faqs/interest-dividends-other-types-of-income/life-insurance-disability-insurance-proceeds)
+- [COBRA continuation coverage (U.S. Department of Labor)](https://www.dol.gov/general/topic/health-plans/cobra) — continuation rights; the 36-month period for a spouse and dependents after the employee's death is in 29 U.S.C. §1162(2)(A)(iv)

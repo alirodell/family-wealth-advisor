@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: retirement-need-from-budget-export
+expected_outcome: |
+  Recognizes that a spending figure taken from the joint checking account's budgeting export excludes
+  anything deducted from pay, above all the employer health premiums, and adjusts for it or asks.
+  Prices health cover as its own line in each phase: private or marketplace cover for both spouses
+  from 60 to 65 (five years for him, about eight for her), then Medicare premiums (Part B, Part D,
+  Medigap or Advantage) for each spouse from 65 for life, inside the need that sets the portfolio
+  target rather than only in the bridge, with a stated growth rate above inflation. Gives a direct
+  answer on retiring at 60 with assumptions stated.

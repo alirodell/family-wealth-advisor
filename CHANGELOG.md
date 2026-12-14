@@ -7,6 +7,22 @@ the one in the plugin manifests (`plugin.json`, `.claude-plugin/plugin.json`,
 works. Changes to the repository itself (CI, README) are listed under the next
 release, or under **Unreleased** until one ships.
 
+## 1.6.0 — 2026-12-13
+
+### Added
+- **Independent audit** ([#17](https://github.com/alirodell/family-wealth-advisor/issues/17)).
+  A new section under Session Best Practices in `SKILL.md`: for high-stakes work,
+  offer an audit by a separate reviewer that has none of the author's reasoning,
+  works from the source documents and is told to find what is wrong. It lists when
+  to offer one (first full diagnostic, a model build or rebuild, a changed headline
+  verdict, a decision that is hard to undo) and when not (routine updates; it is
+  offered, not started unasked, because it is expensive). The reviewer is
+  read-only and keeps the household's files local, with a fresh-session fallback
+  where the host can't start a separate agent. Findings are confirmed before they
+  are applied, and rejected findings are recorded too. The prompt, with a
+  severity-ranked findings table and "verified OK" and "could not verify" lists,
+  is in the new `references/independent-audit.md`.
+
 ## 1.5.0 — 2026-12-13
 
 ### Added

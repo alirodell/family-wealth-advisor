@@ -238,9 +238,19 @@ A full diagnostic carries dozens of figures, and an error in any one of them und
 
 Errors cluster in predictable places: thresholds that differ for married filers, figures that appear in more than one section, percentages computed against different denominators, and statement contents that were skimmed rather than read.
 
+### Independent Audit
+The verification pass above is run by the same agent that wrote the plan, and self-review tends to confirm what is already there. For high-stakes work, also offer an independent audit: a separate reviewer that has **none of the author's reasoning**, works from the **source documents rather than the author's summaries**, and is **told to find what is wrong**.
+
+- **When to offer it**: after the first full diagnostic; after any projection model is built or rebuilt; when new documents change a headline verdict (retirement age, insurance need, a tax position); and before a large decision that is hard to undo (a Roth conversion, a claiming age, a home or policy purchase).
+- **When not to**: routine updates and narrow questions. An audit of a full plan can take many minutes and a large amount of compute, so offer it and say so; don't start it unasked.
+- **How**: where the environment can start a separate agent, start one *without* this conversation's context and without permission to write or edit files. Point it at the plan files, the model code and the source documents (statements, tax returns, SSA statements), with this skill as the standard to audit against, using the prompt in `references/independent-audit.md`. The household's files stay where they are: the auditor reads them locally and sends them nowhere. Where the environment can't start a separate agent, give the client the same prompt to run in a fresh session against the same files.
+- **What comes back**: findings ranked by severity, each with its location, the claim, the evidence and a proposed fix; a "verified OK" list, so coverage is visible; and a "could not verify" list.
+- **Verify before applying.** The audit is model output, not ground truth: findings can be overstated, and a feared problem can disappear once the client supplies a missing fact. Confirm each finding against the source before acting on it, apply the confirmed ones, re-run the affected figures (fixes often surface further errors), and record in the action plan's changelog what changed and why — including findings that were rejected, and the reason.
+
 ---
 
 ## References
 
 - `references/tier-1-foundational.md` through `references/tier-5-legacy-planning.md` — detailed per-tier playbooks (see Income Tier Framework above)
+- `references/independent-audit.md` — the prompt for an independent audit of a plan (see Independent Audit above)
 - `REFERENCE.md` — cross-cutting reference material that applies regardless of tier, such as the backdoor Roth pro-rata rule deep-dive and IRS source links

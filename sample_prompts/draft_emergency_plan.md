@@ -1,0 +1,85 @@
+# Draft an Emergency Financial Plan
+
+Use this prompt to draft a plain-language guide your spouse, partner or
+executor can follow if you die or become incapacitated. It combines two
+things: a directory of what you own and where it is, and a staged action plan
+for the first week, month, quarter and year.
+
+**Works best with:** a workspace holding `Client_Profile.md` and an
+`Investments/` folder of recent statements (see the README's *Setting up your
+workspace*). Insurance policies and estate documents (will, trust, powers of
+attorney) make it more complete but aren't required. Anything the model can't
+find in your documents is left as a `[TODO]` for you to fill in rather than
+guessed.
+
+**Before you run it:** replace the bracketed placeholders. Rerun it once a
+year, or after any big change, to keep the directory current.
+
+**Privacy:** the guide lists only the last 4 digits of account numbers and
+never passwords. Store the finished document somewhere secure and tell the
+person it's written for where to find it.
+
+---
+
+## Prompt
+
+```text
+Please draft an Emergency Financial Plan for my family: a document my
+[spouse/partner/executor] can follow if I die or become incapacitated.
+
+Who it's for: [Name], who [is / is not] involved in our day-to-day finances.
+Write for them in plain language and explain every financial term the first
+time it appears. Write it in my voice, starting with a short personal note
+that I'll edit myself.
+
+Use the documents in this workspace (Client_Profile.md, the Investments/
+folder and its inventory, tax returns, insurance and estate documents if
+present) as the source of truth. Don't estimate any balance or account
+detail you can't find. Leave a clearly marked [TODO] for me instead.
+
+The plan should include:
+
+1. Where things stand: net worth, how much cash we can reach quickly and how
+   many months of spending it covers, and whether anything is urgent. If
+   nothing is, say so plainly.
+2. An asset directory: every account, policy, property and debt, with the
+   institution, account type, last 4 digits only, approximate value and
+   as-of date. For each one, say how [Name] gets access: joint owner,
+   named beneficiary / TOD, spousal rollover, successor owner, or probate.
+   Flag any account where that route is unclear or the beneficiary needs
+   checking.
+3. Bills and autopays: what comes out of which account, so [Name] knows
+   which account has to stay funded.
+4. Income changes: which income stops, which continues, and which new money
+   may arrive (life insurance, Social Security survivor benefits, unvested
+   equity, deferred compensation, final pay).
+5. A staged action plan with separate tracks for death and for incapacity:
+   - First week
+   - First 30 days
+   - 30 to 90 days
+   - 3 to 12 months (retirement account rollovers, retitling, tax filings,
+     revisiting the investment plan)
+   For incapacity, cover powers of attorney, healthcare proxy, accessing
+   accounts held only in my name, and disability insurance.
+6. Things not to do: a "no major decisions for 6 to 12 months" rule, red
+   flags for high-pressure sales, and which accounts to leave alone.
+7. Key contacts: institutions with phone numbers, plus advisor, estate
+   attorney, CPA, employer HR/benefits and insurance agent. Use [TODO] for
+   any I haven't given you.
+8. Where documents live: the will, trust, POA, insurance policies, deeds,
+   tax returns, the password manager and safe deposit box. Describe
+   locations only. Never include passwords or full account numbers.
+9. A one-page summary table of all accounts. It must reconcile with the
+   directory in section 2.
+10. A glossary of every financial term used.
+11. A maintenance section: when this was last updated, what triggers an
+    update (new account, job change, birth, move, beneficiary change), and a
+    short list of my open TODOs.
+
+Before you finish, check that every account in the summary table appears in
+the directory, that the values match, and that the totals add up. List any
+gaps you couldn't fill from my documents.
+
+Output as a .docx titled "[Family] Emergency Financial Guide – [Month Year]",
+marked confidential.
+```

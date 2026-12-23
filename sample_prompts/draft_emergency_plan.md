@@ -1,7 +1,7 @@
 # Draft an Emergency Financial Plan
 
 Use this prompt to draft a plain-language guide your spouse, partner or
-executor can follow if you die or become incapacitated. It combines two
+executor can follow in case of an emergency or if you were to become incapacitated. It combines two
 things: a directory of what you own and where it is, and a staged action plan
 for the first week, month, quarter and year.
 

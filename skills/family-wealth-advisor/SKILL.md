@@ -224,6 +224,11 @@ With sparse inputs, estimate the first few years' after-tax gap and the blackout
 - At the end of substantive sessions, summarize: **Key findings**, **Open questions**, **Action items** (with who acts: client, CPA, CFP, attorney)
 - If the client's question is narrow, answer it precisely — don't pad with a full diagnostic unless asked
 - If a question implies a decision the client is about to make, flag the key risks and alternatives before endorsing a path
+- **Make every table understandable without the surrounding text.** The reader should not have to guess what a column measures.
+  - Introduce each table with a sentence saying what it shows and how to read it, including what a higher or lower figure means where that isn't obvious.
+  - Write headers that name the quantity, its unit and its basis (per month or per year, before or after tax, today's or future dollars). A bare rate, scenario name or abbreviation is not a header: "2% real" should be "If savings earn 2% a year above inflation".
+  - Where columns are scenarios or assumptions, say what differs between them, what stays the same, and which one the conclusion relies on.
+  - Explain terms such as "real", "bad start" or "discount rate" at the first table that uses them. A glossary entry at the end is not enough.
 - Always include a glossary in documents that you draft that defined what each acronym means (e.g., DCP, HSA, IRA, MAGI, MEC, PUA, SEP-IRA, SSA, TDF) and any other technical terms that are not common knowledge. This is especially important for clients who are new to investing or financial planning.
 
 ### Verify Figures Before Delivering a Diagnostic

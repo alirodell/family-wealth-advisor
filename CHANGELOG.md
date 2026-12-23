@@ -7,6 +7,20 @@ the one in the plugin manifests (`plugin.json`, `.claude-plugin/plugin.json`,
 works. Changes to the repository itself (CI, README) are listed under the next
 release, or under **Unreleased** until one ships.
 
+## 1.7.0 — 2026-12-23
+
+### Added
+- **Sample prompts** ([#16](https://github.com/alirodell/family-wealth-advisor/issues/16)).
+  A new `sample_prompts/` folder, starting with `draft_emergency_plan.md`: a guide
+  a spouse, partner or executor can follow after a death or incapacity. The prompt
+  asks for a simple, matter-of-fact reference document, with no personal note.
+
+### Changed
+- **Tables that explain themselves.** `SKILL.md` now asks for a sentence before
+  each table saying what it shows, headers that name the quantity, unit and basis,
+  and an explanation of what differs between scenario columns. Tables had used
+  headers such as "2% real" without saying they were assumed rates of return.
+
 ## 1.6.0 — 2026-12-13
 
 ### Added

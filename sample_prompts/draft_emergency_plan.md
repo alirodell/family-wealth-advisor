@@ -29,8 +29,14 @@ Please draft an Emergency Financial Plan for my family: a document my
 
 Who it's for: [Name], who [is / is not] involved in our day-to-day finances.
 Write for them in plain language and explain every financial term the first
-time it appears. Write it in my voice, starting with a short personal note
-that I'll edit myself.
+time it appears.
+
+Keep it simple and matter of fact. This is a reference document, not a letter
+or counseling: give facts, instructions, deadlines and the reason for a step
+where it matters. Don't include a personal note, reassurance, sympathy,
+encouragement, or remarks about feelings or about how we divided the work. Write
+"The joint checking account pays the mortgage", not "I always handled the bills
+for us".
 
 Use the documents in this workspace (Client_Profile.md, the Investments/
 folder and its inventory, tax returns, insurance and estate documents if

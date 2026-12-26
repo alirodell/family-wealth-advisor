@@ -19,6 +19,10 @@ release, or under **Unreleased** until one ships.
   - Has an optional place for facts that aren't in the documents, such as insurance
     you know you have or don't have.
   - Asks for a sentence or two on what each large account holds.
+- **Scenario tables that can't be misread.** `SKILL.md` now asks scenario tables to say
+  that their columns are alternatives, and to show the arithmetic behind results such
+  as cash left to invest. A reader had taken two outcomes for the same year as a change
+  from one to the other.
 
 ## 1.7.0 — 2026-12-23
 

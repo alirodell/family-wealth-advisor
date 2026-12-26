@@ -227,7 +227,8 @@ With sparse inputs, estimate the first few years' after-tax gap and the blackout
 - **Make every table understandable without the surrounding text.** The reader should not have to guess what a column measures.
   - Introduce each table with a sentence saying what it shows and how to read it, including what a higher or lower figure means where that isn't obvious.
   - Write headers that name the quantity, its unit and its basis (per month or per year, before or after tax, today's or future dollars). A bare rate, scenario name or abbreviation is not a header: "2% real" should be "If savings earn 2% a year above inflation".
-  - Where columns are scenarios or assumptions, say what differs between them, what stays the same, and which one the conclusion relies on.
+  - Where columns are scenarios or assumptions, say what differs between them, what stays the same, and which one the conclusion relies on. Say plainly that they are alternatives, not steps: "Only one of these will happen, depending on how much you spend." Otherwise a reader can take two outcomes for the same year as a change from one to the other.
+  - Show the arithmetic behind any result the reader will want to check, such as cash left to invest or a funding gap. List each amount from the starting figure to the result, for each scenario, so the reader can add it up. If one-time items are included, name them.
   - Explain terms such as "real", "bad start" or "discount rate" at the first table that uses them. A glossary entry at the end is not enough.
 - Always include a glossary in documents that you draft that defined what each acronym means (e.g., DCP, HSA, IRA, MAGI, MEC, PUA, SEP-IRA, SSA, TDF) and any other technical terms that are not common knowledge. This is especially important for clients who are new to investing or financial planning.
 

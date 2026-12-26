@@ -7,6 +7,19 @@ the one in the plugin manifests (`plugin.json`, `.claude-plugin/plugin.json`,
 works. Changes to the repository itself (CI, README) are listed under the next
 release, or under **Unreleased** until one ships.
 
+## 1.8.0 — 2026-12-26
+
+### Changed
+- **Emergency plan sample prompt.**
+  - Asks for full account numbers instead of the last 4 digits, so a spouse or
+    executor can identify each account. Numbers shown only in part get a `[TODO]`.
+    The ban on passwords now covers the whole document.
+  - No longer lets the workspace stand in for where a document is kept. An unknown
+    location is a `[TODO]`.
+  - Has an optional place for facts that aren't in the documents, such as insurance
+    you know you have or don't have.
+  - Asks for a sentence or two on what each large account holds.
+
 ## 1.7.0 — 2026-12-23
 
 ### Added

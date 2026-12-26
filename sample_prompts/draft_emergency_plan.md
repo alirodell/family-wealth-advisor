@@ -82,7 +82,9 @@ The plan should include:
    flags for high-pressure sales, and which accounts to leave alone.
 7. Key contacts: institutions with phone numbers, plus advisor, estate
    attorney, CPA, employer HR/benefits and insurance agent. Use [TODO] for
-   any I haven't given you.
+   any I haven't given you. Take phone numbers only from my documents or the
+   institution's own website, and say which. If you can't confirm a number
+   there, leave a [TODO]. This applies to every phone number in the guide.
 8. Where documents live: the will, trust, POA, insurance policies, deeds,
    tax returns, the password manager and safe deposit box. Describe
    locations only. Don't use this workspace as the location. If I haven't

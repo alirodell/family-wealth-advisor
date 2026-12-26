@@ -19,6 +19,8 @@ release, or under **Unreleased** until one ships.
   - Has an optional place for facts that aren't in the documents, such as insurance
     you know you have or don't have.
   - Asks for a sentence or two on what each large account holds.
+  - Takes phone numbers only from the household's documents or the institution's own
+    website. Test runs had given different numbers for the same institution.
 - **Scenario tables that can't be misread.** `SKILL.md` now asks scenario tables to say
   that their columns are alternatives, and to show the arithmetic behind results such
   as cash left to invest. A reader had taken two outcomes for the same year as a change

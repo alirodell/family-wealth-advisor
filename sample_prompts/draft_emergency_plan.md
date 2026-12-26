@@ -15,9 +15,11 @@ guessed.
 **Before you run it:** replace the bracketed placeholders. Rerun it once a
 year, or after any big change, to keep the directory current.
 
-**Privacy:** the guide lists only the last 4 digits of account numbers and
-never passwords. Store the finished document somewhere secure and tell the
-person it's written for where to find it.
+**Privacy:** the guide lists full account numbers, so the person using it can
+identify each account when they contact an institution. It never includes
+passwords. Treat the finished document like a will or passport: store it
+somewhere secure, don't email it unencrypted, and tell the person it's written
+for where to find it.
 
 ---
 
@@ -43,14 +45,23 @@ folder and its inventory, tax returns, insurance and estate documents if
 present) as the source of truth. Don't estimate any balance or account
 detail you can't find. Leave a clearly marked [TODO] for me instead.
 
+Facts that may not be in the documents (optional): [insurance I know I have or
+don't have, where the original will is kept, accounts with no statement here].
+Use these as given, and note that they came from me.
+
+Include full account numbers, copied exactly from the documents. If a document
+shows only part of a number, give that part and leave a [TODO] for the rest.
+Never include passwords anywhere in the document.
+
 The plan should include:
 
 1. Where things stand: net worth, how much cash we can reach quickly and how
    many months of spending it covers, and whether anything is urgent. If
    nothing is, say so plainly.
 2. An asset directory: every account, policy, property and debt, with the
-   institution, account type, last 4 digits only, approximate value and
-   as-of date. For each one, say how [Name] gets access: joint owner,
+   institution, account type, full account number, approximate value and
+   as-of date. For each large account, add one or two sentences on what it
+   holds. For each one, say how [Name] gets access: joint owner,
    named beneficiary / TOD, spousal rollover, successor owner, or probate.
    Flag any account where that route is unclear or the beneficiary needs
    checking.
@@ -71,10 +82,13 @@ The plan should include:
    flags for high-pressure sales, and which accounts to leave alone.
 7. Key contacts: institutions with phone numbers, plus advisor, estate
    attorney, CPA, employer HR/benefits and insurance agent. Use [TODO] for
-   any I haven't given you.
+   any I haven't given you. Take phone numbers only from my documents or the
+   institution's own website, and say which. If you can't confirm a number
+   there, leave a [TODO]. This applies to every phone number in the guide.
 8. Where documents live: the will, trust, POA, insurance policies, deeds,
    tax returns, the password manager and safe deposit box. Describe
-   locations only. Never include passwords or full account numbers.
+   locations only. Don't use this workspace as the location. If I haven't
+   said where a document is kept, leave a [TODO].
 9. A one-page summary table of all accounts. It must reconcile with the
    directory in section 2.
 10. A glossary of every financial term used.
@@ -83,8 +97,8 @@ The plan should include:
     short list of my open TODOs.
 
 Before you finish, check that every account in the summary table appears in
-the directory, that the values match, and that the totals add up. List any
-gaps you couldn't fill from my documents.
+the directory, that the account numbers and values match, and that the totals
+add up. List any gaps you couldn't fill from my documents.
 
 Output as a .docx titled "[Family] Emergency Financial Guide – [Month Year]",
 marked confidential.
